@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐣 小雞鬧鬧 + Dropbox 檔案存取</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 跳跳蜥蜴動畫容器 -->
+    <div id="lizardContainer"></div>
+    
+    <div class="container">
+        <header>
+            <h1>🐣 小雞鬧鬧 + Dropbox 檔案存取</h1>
+            <p class="subtitle">讓小雞鬧鬧可以存取妳的 Dropbox 檔案</p>
+        </header>
+
+        <main>
+            <div class="section">
+                <h2>📁 選擇資料夾</h2>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="radio" name="folder" value="對話資料夾" checked>
+                        <span>對話資料夾</span>
+                        <small>(1541 個對話)</small>
+                    </label>
+                    <label>
+                        <input type="radio" name="folder" value="鬧鬧資料夾">
+                        <span>鬧鬧資料夾</span>
+                        <small>(其他檔案)</small>
+                    </label>
+                    <label>
+                        <input type="radio" name="folder" value="">
+                        <span>所有資料夾</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🔍 搜尋方式</h2>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="radio" name="searchType" value="keyword" checked>
+                        <span>關鍵字搜尋</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="searchType" value="list">
+                        <span>列出所有檔案</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="searchType" value="read">
+                        <span>讀取特定檔案</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="section" id="keywordSection">
+                <h2>📝 關鍵字 / 檔案名稱</h2>
+                <input type="text" id="keyword" placeholder="例如：佛牌、吃蟑螂、1345_告白小壞壞.md">
+            </div>
+
+            <div class="section">
+                <button id="searchBtn" class="btn-primary">🔍 搜尋</button>
+            </div>
+
+            <div class="section" id="resultsSection" style="display: none;">
+                <h2>📊 搜尋結果</h2>
+                <div id="results"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 💕 by 魔術蜥 🦎🎩</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
